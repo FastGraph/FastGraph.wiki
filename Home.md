@@ -46,7 +46,7 @@ The design of QuickGraph is inspired from the [Boost Graph Library](Boost-Graph-
 
 ## Where to go next
 
-* [Table of Contents](Documentation.md)
+* [Table of Contents](README)
 * [Developer Manual](Developer-Manual)
 * [FAQ](FAQ.md)
 * [Peli's blog](http://blog.dotnetwiki.org)
