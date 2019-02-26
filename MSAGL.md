@@ -1,6 +1,6 @@
 # MSAGL
 
-Microsoft Automatic Graph Layout (fully managed, was [GLEE](GLEE.md))
+Microsoft Automatic Graph Layout (fully managed, was [GLEE](GLEE))
 
 * [MSAGL examples](http://research.microsoft.com/research/msagl/codesamples.aspx)
 
