@@ -17,4 +17,4 @@ class FooGraph : AdjacencyGraph<FooVertex, FooEdge> {} // custom graph type
 
 ## That's it
 
-* You can learn more about [creating graphs](Create-Graphs), [walking graphs](Walking-Graphs) or [mutating graphs](Mutate-Graphs).
+* You can learn more about [[creating graphs|Creating-Graphs]], [[walking graphs|Walking-Graphs]] or [[mutating graphs|Mutating-Graphs]].
