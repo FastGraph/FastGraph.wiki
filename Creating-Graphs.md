@@ -8,7 +8,7 @@ QuickGraph provides several extension methods in ```QuickGraph.GraphExtensions``
 using QuickGraph; // enables extension methods
 
 var edges = new SEdge<int>[]() { new SEdge<int>(1,2), new SEdge<int>(0,1) };
-var graph = edges.ToAdjacencyGraph<int, SEdge<int>>(edges);
+var graph = edges.ToAdjacencyGraph<int, SEdge<int>>();
 ```
 
 ## Create a graph instance
