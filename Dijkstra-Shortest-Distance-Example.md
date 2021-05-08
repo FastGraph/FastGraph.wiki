@@ -13,7 +13,7 @@ Func<TEdge, double> edgeCost = e => 1; // constant cost
 TVertex root = ...;
 
 // compute shortest paths
-TryFunc<TVertex, TEdge> tryGetPaths = graph.ShortestPathDijkstra(edgeCost, root);
+TryFunc<TVertex, TEdge> tryGetPaths = graph.ShortestPathsDijkstra(edgeCost, root);
 
 // query path for given vertices
 TVertex target = ...;
