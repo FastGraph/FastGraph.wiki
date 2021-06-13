@@ -7,7 +7,7 @@ QuickGraph provides several extension methods in ```QuickGraph.GraphExtensions``
 ```csharp
 using QuickGraph; // enables extension methods
 
-var edges = new SEdge<int>[]() { new SEdge<int>(1,2), new SEdge<int>(0,1) };
+var edges = new SEdge<int>[] { new SEdge<int>(1,2), new SEdge<int>(0,1) };
 var graph = edges.ToAdjacencyGraph<int, SEdge<int>>();
 ```
 
@@ -27,7 +27,7 @@ var g = new AdjacencyGraph<int, TaggedEdge<int, string>>();
 You may have already a dictionary on hand that represents a graph, where the keys are the vertices and the value is a collection of out-edges (or adjacent edges). You can wrap this dictionary with QuickGraph without re-allocating new memory:
 
 ```csharp
-Dictionary<int, int[]()> dic = ...; // vertex -> target edges
+Dictionary<int, int[]> dic = ...; // vertex -> target edges
 var graph = dic.ToVertexAndEdgeListGraph(
     kv => Array.ConvertAll(kv.Value, v => new SEquatableEdge<int>(kv.Key, v))
     );
@@ -56,7 +56,7 @@ g.AddVertex(v2);
 The edges ```(v1,v2)``` and ```(v2,v1)``` are created and added to the graph.
 
 ```csharp
-var e1 = new TaggedEdge<int,string>(v1,v2,”hello”);
+var e1 = new TaggedEdge<int,string>(v1,v2,"hello");
 
 g.AddEdge(e1); 
 ```
@@ -67,7 +67,7 @@ You can also add an edge and implicitly add the vertices if they are missing
 
 ```csharp
 // v3, v4 are not added to the graph yet
-var e2 = new TaggedEdge<int,string>(v3,v4,”hello”);
+var e2 = new TaggedEdge<int,string>(v3,v4,"hello");
 
 g.AddVerticesAndEdge(e2);
 ```
