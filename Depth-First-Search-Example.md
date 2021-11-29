@@ -12,7 +12,7 @@ The depth-first-search algorithm is part of a family of graph algorithms that co
 * `Black`: vertex discovered and sub-tree traversal finished
 
 _Tip:_
->In QuikGraph, algorithms that colorize vertices implement the `IVertexColorizerAlgorithm` interface.
+>In FastGraph, algorithms that colorize vertices implement the `IVertexColorizerAlgorithm` interface.
 
 The depth first search is implemented by the `DepthFirstSearchAlgorithm` class. This class exposes a number of events (not all are detailed here) that are used by observers:
 
@@ -97,7 +97,7 @@ using (observer.Attach(dfs)) // Attach/detach to DFS events
 
 # **Filtered** Depth First Search Example
 
-When going through all the tree is undesired, QuikGraph allows to use `outEdgesFilter` function to avoid going in undesirable areas of the graph.
+When going through all the tree is undesired, FastGraph allows to use `outEdgesFilter` function to avoid going in undesirable areas of the graph.
 The following example shows how to filter edges of a currently visited vertex.
 
 ```csharp

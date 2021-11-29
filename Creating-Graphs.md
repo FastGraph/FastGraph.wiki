@@ -2,10 +2,10 @@
 
 ## Easy creation with extension methods
 
-QuikGraph provides several extension methods in  ```QuikGraph.GraphExtensions``` to create graph from list of edge or vertices. For example, from an ```IEnumerable<Edge<int>>```:
+FastGraph provides several extension methods in  ```FastGraph.GraphExtensions``` to create graph from list of edge or vertices. For example, from an ```IEnumerable<Edge<int>>```:
 
 ```csharp
-using QuikGraph; // enables extension methods
+using FastGraph; // enables extension methods
 
 var edges = new[] { new Edge<int>(1, 2), new Edge<int>(0,1) };
 var graph = edges.ToAdjacencyGraph<int, Edge<int>>();
@@ -24,7 +24,7 @@ var graph = new AdjacencyGraph<int, TaggedEdge<int, string>>();
 
 ## Wrapping a dictionary into a graph
 
-You may have already a dictionary on hand that represents a graph, where the keys are the vertices and the value is a collection of out-edges (or adjacent edges). You can wrap this dictionary with QuikGraph without re-allocating new memory:
+You may have already a dictionary on hand that represents a graph, where the keys are the vertices and the value is a collection of out-edges (or adjacent edges). You can wrap this dictionary with FastGraph without re-allocating new memory:
 
 ```csharp
 Dictionary<int, int[]> dictionary = ...; // Vertex -> Target edges
@@ -59,7 +59,7 @@ var edge1 = new TaggedEdge<int, string>(vertex1, vertex2, "hello");
 graph.AddEdge(edge1); 
 ```
 
-For more details about QuikGraph built-in edge objects you can consult the [Edges](Edges) page.
+For more details about FastGraph built-in edge objects you can consult the [Edges](Edges) page.
 
 ## Adding edges (and vertices)
 

@@ -1,11 +1,11 @@
 # Algorithm Extensions
 
-`AlgorithmExtensions` (in the `QuikGraph.Algorithms` namespace) provides a number of **extension methods** on graphs to solve common graph problems.
+`AlgorithmExtensions` (in the `FastGraph.Algorithms` namespace) provides a number of **extension methods** on graphs to solve common graph problems.
 
-Adding a reference to the `QuikGraph.Algorithms` namespace like:
+Adding a reference to the `FastGraph.Algorithms` namespace like:
 
 ```csharp
-using QuikGraph.Algorithms;
+using FastGraph.Algorithms;
 ```
 
 gives access to algorithms as well as the extensions.

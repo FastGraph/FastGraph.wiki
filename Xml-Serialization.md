@@ -1,6 +1,6 @@
 # Xml Serialization
 
-QuikGraph supports loading and saving graphs to and from Xml. The implementation builds on top of `XmlReader` and `XmlWriter` and is located in the `SerializationExtensions` class from the `QuickGraph.Serialization` module.
+FastGraph supports loading and saving graphs to and from Xml. The implementation builds on top of `XmlReader` and `XmlWriter` and is located in the `SerializationExtensions` class from the `FastGraph.Serialization` module.
 
 ## Serializing graphs
 
@@ -25,7 +25,7 @@ using (var writer = XmlWriter.Create(...))
     graph.SerializeToXml(
         writer,
         v => v.ID, // Let's use ID as the vertex ID
-        AlgorithmExtensions.GetEdgeIdentity(graph), // Let QuikGraph give an id to edges
+        AlgorithmExtensions.GetEdgeIdentity(graph), // Let FastGraph give an id to edges
         "graph", "myvertex", "myedge", "" // names of the graph, vertex, edge, node xml tags and the namespace uri
     );
 }

@@ -4,10 +4,10 @@ This **single source shortest path** can be expressed as follows: given a weight
 
 Depending on the properties of the weights and the graph, different algorithms can be applied:
 
-* positive weights and graph is a [Directed Acyclic Graph](http://en.wikipedia.org/wiki/Directed_acyclic_graph): [DagShortestPathAlgorithm](https://kernelith.github.io/QuikGraph/api/QuikGraph.Algorithms.ShortestPath.DagShortestPathAlgorithm-2.html)
-* positive weights: [DijsktraShortestPathAlgorithm](https://kernelith.github.io/QuikGraph/api/QuikGraph.Algorithms.ShortestPath.DijkstraShortestPathAlgorithm-2.html)
-* positive weights, with heuristics: [AStartShortestPathAlgorithm](https://kernelith.github.io/QuikGraph/api/QuikGraph.Algorithms.ShortestPath.AStarShortestPathAlgorithm-2.html)
-* positive or negative weights: [BellmanFordShortestPathAlgorithm](https://kernelith.github.io/QuikGraph/api/QuikGraph.Algorithms.ShortestPath.BellmanFordShortestPathAlgorithm-2.html)
+* positive weights and graph is a [Directed Acyclic Graph](http://en.wikipedia.org/wiki/Directed_acyclic_graph): `DagShortestPathAlgorithm` <!-- TODO: api/FastGraph.Algorithms.ShortestPath.DagShortestPathAlgorithm-2 -->
+* positive weights: `DijsktraShortestPathAlgorithm` <!-- api/FastGraph.Algorithms.ShortestPath.DijkstraShortestPathAlgorithm-2 -->
+* positive weights, with heuristics: `AStartShortestPathAlgorithm` <!-- TODO: api/FastGraph.Algorithms.ShortestPath.AStarShortestPathAlgorithm-2 -->
+* positive or negative weights: `BellmanFordShortestPathAlgorithm` <!-- TODO: api/FastGraph.Algorithms.ShortestPath.BellmanFordShortestPathAlgorithm-2 -->
 
 ## Quick example
 

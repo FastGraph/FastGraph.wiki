@@ -1,6 +1,6 @@
 # Representations
 
-QuikGraph provides various data structures that can represent directed/undirected dense/sparse graphs. All data structures are serializable`, `cloneable and **not** thread safe.
+FastGraph provides various data structures that can represent directed/undirected dense/sparse graphs. All data structures are serializable`, `cloneable and **not** thread safe.
 
 Graphs are mutable or immutable (immutable graphs usually have a more compact representation).
 The delegate based graphs can be used to keep the memory consumption low.

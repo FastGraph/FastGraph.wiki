@@ -15,4 +15,4 @@ foreach(TVertex vertex in graph.TopologicalSort())
 }
 ```
 
-QuikGraph contains a second topological sort algorithm that sorts vertices by increasing in-degree such that source vertices are taken first. It is implemented by `SourceFirstTopologicalSortAlgorithm` and wrapped by the extension method `AlgorithmExtensions.SourceFirstTopologicalSort`.
+FastGraph contains a second topological sort algorithm that sorts vertices by increasing in-degree such that source vertices are taken first. It is implemented by `SourceFirstTopologicalSortAlgorithm` and wrapped by the extension method `AlgorithmExtensions.SourceFirstTopologicalSort`.

@@ -1,10 +1,10 @@
 # Visualization Using Graphviz
 
-QuikGraph supports generating _dot_ files or string, the file format of [Graphviz](http://www.graphviz.org/), based on a given graph.
-All Graphviz related features are located in the `QuikGraph.Graphviz` module.
+FastGraph supports generating _dot_ files or string, the file format of [Graphviz](http://www.graphviz.org/), based on a given graph.
+All Graphviz related features are located in the `FastGraph.Graphviz` module.
 
 This format allows to call external dot executable or any other executable supporting _dot_ format to render the graph.
-`QuikGraph.Graphviz` is the bridge to this format to make it easy to make a render of a graph.
+`FastGraph.Graphviz` is the bridge to this format to make it easy to make a render of a graph.
 
 ## Basic graph rendering (dot)
 
@@ -31,7 +31,7 @@ A nice online tool to test the rendering of dot graph is available [there](https
 
 ### Graphviz algorithm by extension
 
-To make it even more easy to convert a QuikGraph graph to _dot_, the QuikGraph.Graphviz module provides useful extensions to make the conversion like the followings:
+To make it even more easy to convert a FastGraph graph to _dot_, the FastGraph.Graphviz module provides useful extensions to make the conversion like the followings:
 
 ```csharp
 IEdgeListGraph<TVertex, TEdge> graph = ...;
@@ -52,13 +52,13 @@ string dotGraph = graph.ToGraphviz(algorithm =>
 
 ## Custom graph rendering
 
-QuikGraph sends the generated `dot` code to a 'dot engine' interface which is supposed to do the rest of the work. This is where you can plugin and add any additional steps.
+FastGraph sends the generated `dot` code to a 'dot engine' interface which is supposed to do the rest of the work. This is where you can plugin and add any additional steps.
 
-QuikGraph provides a simple rendering engine that writes the dot file to disk but you are free to do other things by implementing the `IDotEngine` in your own way.
+FastGraph provides a simple rendering engine that writes the dot file to disk but you are free to do other things by implementing the `IDotEngine` in your own way.
 
 ## Basic graph rendering (svg)
 
-QuikGraph.Graphviz module also provides a feature to export a graph as an SVG image. Like the `ToGraphviz` extension there is one called `ToSvg` that performs the conversion.
+FastGraph.Graphviz module also provides a feature to export a graph as an SVG image. Like the `ToGraphviz` extension there is one called `ToSvg` that performs the conversion.
 
 ```csharp
 IEdgeListGraph<TVertex, TEdge> graph = ...;

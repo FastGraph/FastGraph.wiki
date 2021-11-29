@@ -1,8 +1,8 @@
 # Overview
 
-**QuikGraph** is a library containing generic graph data structures and algorithms for .NET.
+**FastGraph** is a library containing generic graph data structures and algorithms for .NET.
 
-* _Generic_: QuikGraph uses .NET generics which makes it very flexible and more efficient.
+* _Generic_: FastGraph uses .NET generics which makes it very flexible and more efficient.
 * [Graph data structures](Representations): [adjacency list](AdjacencyGraph) and [bidirectional list](BidirectionalGraph) to represent directed graph.
 * [Algorithms](Algorithms): efficient algorithms for solving classic graph theory problems like [maximum flow](Maximum-Flow), [topological sort](Topological-Sort), [shortest path](Shortest-Path), [depth first search](Depth-First-Search-Example), etc.
 

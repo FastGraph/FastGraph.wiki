@@ -1,6 +1,6 @@
 # GraphML Serialization
 
-[GraphML](http://graphml.graphdrawing.org) is a comprehensive and easy-to-use file format for graphs. QuikGraph supports loading and saving directed graphs to this format. The GraphML serialization APIs are exposed through the `GraphMLExtensions` extension methods (in `QuikGraph.Serialization`).
+[GraphML](http://graphml.graphdrawing.org) is a comprehensive and easy-to-use file format for graphs. FastGraph supports loading and saving directed graphs to this format. The GraphML serialization APIs are exposed through the `GraphMLExtensions` extension methods (in `FastGraph.Serialization`).
 
 The serialization code uses dynamic code generation to provide high performance in reading and writing custom properties.
 

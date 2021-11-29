@@ -1,13 +1,13 @@
-# Using QuikGraph
+# Using FastGraph
 
 ## Setting up your project
 
-* Add a package reference to `QuikGraph` to your project. (`<PackageReference Include="QuikGraph" Version="X.Y.Z" />`). Or if you're not in an environment supporting NuGet, simply add a reference to the `QuikGraph.dll` that fit your constraint target version.
-* Most data structures are defined under the `QuikGraph` namespace, and algorithms are under the `QuikGraph.Algorithms` namespace.
+* Add a package reference to `FastGraph` to your project. (`<PackageReference Include="FastGraph" Version="X.Y.Z" />`). Or if you're not in an environment supporting NuGet, simply add a reference to the `FastGraph.dll` that fit your constraint target version.
+* Most data structures are defined under the `FastGraph` namespace, and algorithms are under the `FastGraph.Algorithms` namespace.
 
 ## Identify the vertex and edge types
 
-The vertex type can be any type as all QuikGraph data structure are generic. The edge type must implement the `IEdge<TVertex>` interface:
+The vertex type can be any type as all FastGraph data structure are generic. The edge type must implement the `IEdge<TVertex>` interface:
 
 ```csharp
 class FooVertex {} // Custom vertex type

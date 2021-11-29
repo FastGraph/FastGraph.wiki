@@ -1,12 +1,12 @@
-# QuikGraph
+# FastGraph
 
-<img src="images/quikgraph_logo.png" width="128" height="128" style="display: block; margin-left: auto; margin-right: auto" />
+<img src="images/fastgraph_logo.png" width="128" height="128" style="display: block; margin-left: auto; margin-right: auto" />
 
 ## General information
 
-QuikGraph provides generic directed/undirected graph data structures and algorithms for .NET.
+FastGraph provides generic directed/undirected graph data structures and algorithms for .NET.
 
-QuikGraph comes with algorithms such as depth first search, breath first search, A* search, shortest path, k-shortest path, maximum flow, minimum spanning tree, etc.
+FastGraph comes with algorithms such as depth first search, breath first search, A* search, shortest path, k-shortest path, maximum flow, minimum spanning tree, etc.
 
   * [Reflector.Graph Add-in](http://reflectoraddins.codeplex.com/)
   * [Graph#, layout algorithms](http://graphsharp.codeplex.com/)
@@ -16,7 +16,7 @@ QuikGraph comes with algorithms such as depth first search, breath first search,
   * [Dependency Viewer](http://dependencyvisualizer.codeplex.com/)
 
 
-QuikGraph supports a wide range of targets for maximal compatibility.
+FastGraph supports a wide range of targets for maximal compatibility.
 
 - .NET Standard 1.3+
 - .NET Core 1.0+
@@ -25,7 +25,7 @@ QuikGraph supports a wide range of targets for maximal compatibility.
 
 Supports Source Link
 
-**[Getting started with QuikGraph](README)**
+**[Getting started with FastGraph](README)**
 
 ## A simple example
 
@@ -45,36 +45,34 @@ See also [DataSetGraph](DataSetGraph).
 
 ## Packages
 
-QuikGraph is available on [NuGet](https://www.nuget.org) in several modules.
+FastGraph is available on [NuGet](https://www.nuget.org) in several modules.
 
-[![Nuget Status](https://img.shields.io/nuget/v/quikgraph.svg)](https://www.nuget.org/packages/QuikGraph) [QuikGraph](https://www.nuget.org/packages/QuikGraph) (Core)
+[![Nuget Status](https://img.shields.io/nuget/v/fastgraph.svg)](https://www.nuget.org/packages/FastGraph) [FastGraph](https://www.nuget.org/packages/FastGraph) (Core)
 
-    PM> Install-Package QuikGraph
+    PM> Install-Package FastGraph
 
-[![Nuget Status](https://img.shields.io/nuget/v/quikgraph.serialization.svg)](https://www.nuget.org/packages/QuikGraph.Serialization) [QuikGraph.Serialization](https://www.nuget.org/packages/QuikGraph.Serialization)
+[![Nuget Status](https://img.shields.io/nuget/v/fastgraph.serialization.svg)](https://www.nuget.org/packages/FastGraph.Serialization) [FastGraph.Serialization](https://www.nuget.org/packages/FastGraph.Serialization)
 
-    PM> Install-Package QuikGraph.Serialization
+    PM> Install-Package FastGraph.Serialization
 
-[![Nuget Status](https://img.shields.io/nuget/v/quikgraph.graphviz.svg)](https://www.nuget.org/packages/QuikGraph.Graphviz) [QuikGraph.Graphviz](https://www.nuget.org/packages/QuikGraph.Graphviz)
+[![Nuget Status](https://img.shields.io/nuget/v/fastgraph.graphviz.svg)](https://www.nuget.org/packages/FastGraph.Graphviz) [FastGraph.Graphviz](https://www.nuget.org/packages/FastGraph.Graphviz)
 
-    PM> Install-Package QuikGraph.Graphviz
+    PM> Install-Package FastGraph.Graphviz
 
-[![Nuget Status](https://img.shields.io/nuget/v/quikgraph.data.svg)](https://www.nuget.org/packages/QuikGraph.Data) [QuikGraph.Data](https://www.nuget.org/packages/QuikGraph.Data)
+[![Nuget Status](https://img.shields.io/nuget/v/fastgraph.data.svg)](https://www.nuget.org/packages/FastGraph.Data) [FastGraph.Data](https://www.nuget.org/packages/FastGraph.Data)
 
-    PM> Install-Package QuikGraph.Data
+    PM> Install-Package FastGraph.Data
 
-[![Nuget Status](https://img.shields.io/nuget/v/quikgraph.msagl.svg)](https://www.nuget.org/packages/QuikGraph.MSAGL) [QuikGraph.MSAGL](https://www.nuget.org/packages/QuikGraph.MSAGL)
+[![Nuget Status](https://img.shields.io/nuget/v/fastgraph.msagl.svg)](https://www.nuget.org/packages/FastGraph.MSAGL) [FastGraph.MSAGL](https://www.nuget.org/packages/FastGraph.MSAGL)
 
-    PM> Install-Package QuikGraph.MSAGL
+    PM> Install-Package FastGraph.MSAGL
 
-[![Nuget Status](https://img.shields.io/nuget/v/quikgraph.petri.svg)](https://www.nuget.org/packages/QuikGraph.Petri) [QuikGraph.Petri](https://www.nuget.org/packages/QuikGraph.Petri)
+[![Nuget Status](https://img.shields.io/nuget/v/fastgraph.petri.svg)](https://www.nuget.org/packages/FastGraph.Petri) [FastGraph.Petri](https://www.nuget.org/packages/FastGraph.Petri)
 
-    PM> Install-Package QuikGraph.Petri
+    PM> Install-Package FastGraph.Petri
 
 ## Where to go next
 
 * [Table of Contents](README)
-* [Documentation](https://kernelith.github.io/QuikGraph)
 * [Developer Manual](Developer-Manual)
 * [FAQ](FAQ)
-* [Peli's blog](http://blog.dotnetwiki.org)

@@ -1,6 +1,6 @@
 # Serialization
 
-QuikGraph is a modular library that has a serialization module.
+FastGraph is a modular library that has a serialization module.
 It allows to save and load graphs from files (or streams) using different serialization kinds.
 
 * [.NET Serialization](.NET-Serialization) based on the built-in .NET serialization services.

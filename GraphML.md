@@ -6,4 +6,4 @@ GraphML is a comprehensive and easy-to-use file format for graphs. It consists o
 [GraphML](http://graphml.graphdrawing.org) specification
 
 
-QuikGraph [supports 'native' serialization to and from GraphML](GraphML-Serialization) via the QuikGraph.Serialization module.
+FastGraph [supports 'native' serialization to and from GraphML](GraphML-Serialization) via the FastGraph.Serialization module.

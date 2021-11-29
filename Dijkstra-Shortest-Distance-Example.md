@@ -5,8 +5,8 @@
 The `AlgorithmExtensions` class contains several helper methods to execute the algorithm on a given graph.
 
 ```csharp
-using QuikGraph;
-using QuikGraph.Algorithms;
+using FastGraph;
+using FastGraph.Algorithms;
 
 IVertexAndEdgeListGraph<TVertex, TEdge> graph = ...;
 Func<TEdge, double> edgeCost = edge => 1; // Constant cost
@@ -71,7 +71,7 @@ foreach (string vertex in graph.Vertices)
 
 ### Using a dictionary for edge costs
 
-Because the algorithm takes a delegate as the edge cost, one cannot simply pass a dictionary. QuikGraph provides an helper method, `GetIndexer`, to make the conversion
+Because the algorithm takes a delegate as the edge cost, one cannot simply pass a dictionary. FastGraph provides an helper method, `GetIndexer`, to make the conversion
 
 ```csharp
 Dictionary<TEdge, double> edgeCostDictionary = ...;

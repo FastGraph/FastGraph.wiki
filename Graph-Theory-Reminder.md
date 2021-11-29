@@ -1,6 +1,6 @@
 # Graph Theory Reminder
 
-This is intended to refresh these notions for those who have not played with them recently. It is also intended to specify the standards names used in the project and the library itself. As much as possible, QuikGraph naming convention follows the standard of graph theory naming.
+This is intended to refresh these notions for those who have not played with them recently. It is also intended to specify the standards names used in the project and the library itself. As much as possible, FastGraph naming convention follows the standard of graph theory naming.
 
 ![reminder](images/Graph_Theory/reminder_graph_concepts.png)
 
@@ -12,7 +12,7 @@ Let us start by redefining the basic concepts of directed graphs, vertices and e
 
 _Tip:_
 
-* **TVertex** and **TEdge** are generic parameters in QuikGraph. The `TEdge` parameter has an additional constraint that it has to implement `IEdge<TVertex>`
+* **TVertex** and **TEdge** are generic parameters in FastGraph. The `TEdge` parameter has an additional constraint that it has to implement `IEdge<TVertex>`
 
 ```csharp
 public interface IEdge<TVertex>
@@ -36,7 +36,7 @@ public interface ISomeGraph<TVertex, TEdge>
 * A **weighted directed graph** `G:(VxExW)` is a directed graph with an additional relation that associate each edge to a weight: `e -> w(e)` (for example, the distance).
 * An [adjacency graph](AdjacencyGraph) is a data structure to represent a directed graph where the out-edges of any vertex can be accessed in amortized constant time.
 * A [bidirectional graph](BidirectionalGraph) is a data structure to represent directed graph where both the out-edges and the in-edges of any vertex can be accessed in amortized constant time.
-* QuickGraph also provides data structures for UndirectedGraph.
+* FastGraph also provides data structures for UndirectedGraph.
 
 _Tip:_
 >The adjacency graph is implemented as a dictionary of Vertex to a collection of out-edges. When using a bidirectional graph, two dictionaries (one for in-edges, one for out-edges) have to be used, which doubles the required memory. Such data structures are most efficient for sparse graphs.

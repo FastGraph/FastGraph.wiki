@@ -1,6 +1,6 @@
 ## Visualization Using MSAGL
 
-QuikGraph supports [MSAGL](https://github.com/Microsoft/automatic-graph-layout) to render the graphs. The `QuikGraph.MSAGL` module contains specialized "populators" that converts a QuikGraph graph into an MSAGL graph.
+FastGraph supports [MSAGL](https://github.com/Microsoft/automatic-graph-layout) to render the graphs. The `FastGraph.MSAGL` module contains specialized "populators" that converts a FastGraph graph into an MSAGL graph.
 This is possible through convenient extensions methods:
 
 ```csharp
@@ -40,4 +40,4 @@ Graph msaglGraph = graph.ToMsaglGraph((sender, args) => args.Node.Attr.Shape = S
 
 ## Side note
 
-If you need a support of Graphviz conversion like available in MSAGL, you can also consider using the [QuikGraph.Graphviz](Visualization-Using-Graphviz) module.
+If you need a support of Graphviz conversion like available in MSAGL, you can also consider using the [FastGraph.Graphviz](Visualization-Using-Graphviz) module.

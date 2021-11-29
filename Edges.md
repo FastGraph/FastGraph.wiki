@@ -1,6 +1,6 @@
 # Edges (directed edge)
 
-While a vertex could be any type with QuikGraph, the edge type must implement `IEdge<TVertex>` (and comply to it's contract). QuikGraph comes with various default implementations:
+While a vertex could be any type with FastGraph, the edge type must implement `IEdge<TVertex>` (and comply to it's contract). FastGraph comes with various default implementations:
 
 * Classes
   * `Edge<TVertex>`, a vanilla implementation,

@@ -29,7 +29,7 @@
   * Adapters
     * [BidirectionalGraphAdapter](BidirectionalGraphAdapter)
     * [UndirectedBidirectionalGraph](UndirectedBidirectionalGraph)
-* [Using Quikgraph](Using-Quikgraph)
+* [Using FastGraph](Using-FastGraph)
   * [Creating Graphs](Creating-Graphs)
   * [Walking Graphs](Walking-Graphs)
   * [Mutating Graphs](Mutating-Graphs)
@@ -56,7 +56,6 @@
   * [GraphML Serialization](GraphML-Serialization)
   * [Xml Serialization](Xml-Serialization)
 * [Visualization](Visualization)
-  * [Visualization Using GraphShape](Visualization-Using-GraphShape)
   * [Visualization Using Graphviz](Visualization-Using-Graphviz)
   * [Visualization Using MSAGL](Visualization-Using-MSAGL)
 * Integrations
