@@ -70,7 +70,7 @@ dfs.Compute();
 
 ![8](images/DFS/Depth_First_Search_Example_dfs_finishvertex.png)
 
-The figures above show when the events are called. The events are used by the observers to record data. For example, using the `TreeEdge` event one can extract a tree out of the graph. The tree is recorded under the form of a dictionary associating each vertex with it’s predecessor.
+The figures above show when the events are called. The events are used by the observers to record data. For example, using the [`TreeEdge`](TreeEdge) event one can extract a tree out of the graph. The tree is recorded under the form of a dictionary associating each vertex with it’s predecessor.
 
 ```csharp
 Dictionary<TVertex, TEdge> verticesPredecessors;

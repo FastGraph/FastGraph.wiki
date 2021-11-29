@@ -8,6 +8,14 @@ QuikGraph provides generic directed/undirected graph data structures and algorit
 
 QuikGraph comes with algorithms such as depth first search, breath first search, A* search, shortest path, k-shortest path, maximum flow, minimum spanning tree, etc.
 
+  * [Reflector.Graph Add-in](http://reflectoraddins.codeplex.com/)
+  * [Graph#, layout algorithms](http://graphsharp.codeplex.com/)
+  * [Jolt.Net, a backing store for a generic finite state machine implementation](http://jolt.codeplex.com)
+  * [JSL StyleCop, Custom rules for Microsoft's StyleCop utility](http://jslstylecop.codeplex.com/)
+  * [NDepend, codebase macro analysis](http://www.ndepend.com/)
+  * [Dependency Viewer](http://dependencyvisualizer.codeplex.com/)
+
+
 QuikGraph supports a wide range of targets for maximal compatibility.
 
 - .NET Standard 1.3+
@@ -67,4 +75,6 @@ QuikGraph is available on [NuGet](https://www.nuget.org) in several modules.
 
 * [Table of Contents](README)
 * [Documentation](https://kernelith.github.io/QuikGraph)
-* [External Information](https://quickgraph.codeplex.com/documentation) (The website was closed)
+* [Developer Manual](Developer-Manual)
+* [FAQ](FAQ)
+* [Peli's blog](http://blog.dotnetwiki.org)

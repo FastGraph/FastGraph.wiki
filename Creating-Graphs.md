@@ -2,7 +2,7 @@
 
 ## Easy creation with extension methods
 
-QuikGraph provides several extension methods in `QuikGraph.GraphExtensions` to create graph from list of edge or vertices. For example, from an `IEnumerable<Edge<int>>`:
+QuikGraph provides several extension methods in  ```QuikGraph.GraphExtensions``` to create graph from list of edge or vertices. For example, from an ```IEnumerable<Edge<int>>```:
 
 ```csharp
 using QuikGraph; // enables extension methods

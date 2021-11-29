@@ -11,9 +11,9 @@ The delegate based graphs can be used to keep the memory consumption low.
   * [BidirectionalMatrixGraph](BidirectionalMatrixGraph) represented by an array. Efficient for dense directed graphs with known number of vertices.
   * [ArrayAdjacencyGraph](ArrayAdjacencyGraph) and [ArrayBidirectionalGraph](ArrayBidirectionalGraph) are read only equivalent of [AdjacencyGraph](AdjacencyGraph) and [BidirectionalGraph](BidirectionalGraph). They also use slightly less memory.
   * [CompressedSparseRowGraph](CompressedSparseRowGraph) is an adjacency graph using a compact representation called [compressed sparse row](http://www.cs.utk.edu/~dongarra/etemplates/node373.html). Only the vertex can be of custom type.
-  * [DelegateImplicitGraph](DelegateImplicitGraph) wraps the `IImplicitGraph` interface on top of a delegate that a vertex to a set of out vertices. This representation is efficient for large graph that cannot be stored in memory at once.
-  * [DelegateIncidenceGraph](DelegateIncidenceGraph) wraps the `IIncidenceGraph` interface, and extends [DelegateImplicitGraph](DelegateImplicitGraph).
-  * [DelegateVertexAndEdgeListGraph](DelegateVertexAndEdgeListGraph) wraps the `IVertexAndEdgeListGraph`, extends the DelegateIncidenceGraph, and also uses an enumeration for the vertices.
+  * [DelegateImplicitGraph](DelegateImplicitGraph) wraps the [`IImplicitGraph`](IImplicitGraph) interface on top of a delegate that a vertex to a set of out vertices. This representation is efficient for large graph that cannot be stored in memory at once.
+  * [DelegateIncidenceGraph](DelegateIncidenceGraph) wraps the [`IIncidenceGraph`](IIncidenceGraph) interface, and extends [DelegateImplicitGraph](DelegateImplicitGraph).
+  * [DelegateVertexAndEdgeListGraph](DelegateVertexAndEdgeListGraph) wraps the [`IVertexAndEdgeListGraph`](IVertexAndEdgeListGraph), extends the DelegateIncidenceGraph, and also uses an enumeration for the vertices.
 * Undirected graphs
   * [UndirectedGraph](UndirectedGraph) provides a representation for sparse undirected graphs.
 * Adapters

@@ -25,6 +25,7 @@
     * [DelegateVertexAndEdgeListGraph](DelegateVertexAndEdgeListGraph)
     * [DelegateImplicitUndirectedGraph](DelegateImplicitUndirectedGraph)
     * [DelegateUndirectedGraph](DelegateUndirectedGraph)
+  * [Edges](Edges)
   * Adapters
     * [BidirectionalGraphAdapter](BidirectionalGraphAdapter)
     * [UndirectedBidirectionalGraph](UndirectedBidirectionalGraph)
@@ -37,8 +38,9 @@
   * [Dijkstra Shortest Distance Example](Dijkstra-Shortest-Distance-Example)
   * [Problems And Algorithms](Problems-And-Algorithms)
     * [Topological Sort](Topological-Sort)
-    * [Strongly Connected Components](Strongly-Connected-Components)
-    * [Incremental Connected Components](Incremental-Connected-Components)
+    * [Connected Components](Connected-Components)
+      * [Strongly Connected Components](Strongly-Connected-Components)
+      * [Incremental Connected Components](Incremental-Connected-Components)
     * [Shortest Path](Shortest-Path): Dijkstra, A-star, etc...
       * [Floyd Warshall All Path Shortest Path](Floyd-Warshall-All-Path-Shortest-Path)
     * [Ranked Shortest Path](Ranked-Shortest-Path) (also known as k-shortest path)

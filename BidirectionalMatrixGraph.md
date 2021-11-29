@@ -1,8 +1,7 @@
 # BidirectionalMatrixGraph
 
-The `BidirectionalMatrixGraph<TEdge>` provides an efficient data structure to access the out-edges and the in-edges of a vertex of dense directed graphs with known number of vertices.
+The ```BidirectionalMatrixGraph<TVertex, TEdge>``` provides an efficient data structure to access the out-edges and the in-edges of a vertex of dense directed graphs with known number of vertices. This class is mutable, serializable, cloneable and [can be constructed in many different ways](Creating-Graphs). Internally, the data structure keeps a 2D fixed size array of edges.
 
-This class is mutable, serializable, cloneable and [can be constructed in many different ways](Creating-Graphs). Internally, the data structure keeps a 2D fixed size array of edges.
 Note that multi-edges are not supported in this graph structure.
 
 ```csharp
